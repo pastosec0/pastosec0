@@ -1,5 +1,5 @@
 # 💫 About Me:
-ADHD patient 0 nintendero mexican natalier of heart <3 I collect retro things I LOVE RPGs<br><br>oh my swirls!!!
+ADHD patient 0 nintendero mexican natalier of heart <3 I collect retro things I LOVE  RPGs<br><br>oh my swirls!!! <br><br> user arch linux+hyprland
 
 
 ## 🌐 Socials:
